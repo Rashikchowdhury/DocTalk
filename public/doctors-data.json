@@ -1,0 +1,219 @@
+[
+    {
+        "id": 1,
+        "name": "Dr. Ahsan Rahman",
+        "qualification": "MBBS, FCPS (Medicine)",
+        "specialty": "Internal Medicine Specialist",
+        "graduation": "General Medicine",
+        "reg_no": "BMDC-11234",
+        "experience_years": 12,
+        "available": true,
+        "display": true,
+        "workdays": [
+            "Sunday",
+            "Tuesday",
+            "Thursday"
+        ],
+        "consultation_fee": 800,
+        "img": "https://i.postimg.cc/cCvz81md/beautiful-young-female-doctor-looking-camera-office.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Dr. Tahmina Akter",
+        "qualification": "MBBS, FCPS (Cardiology)",
+        "specialty": "Cardiologist",
+        "graduation": "General Medicine",
+        "reg_no": "BMDC-14567",
+        "experience_years": 9,
+        "available": true,
+        "display": true,
+        "workdays": [
+            "Monday",
+            "Wednesday",
+            "Saturday"
+        ],
+        "consultation_fee": 1000,
+        "img": "https://i.postimg.cc/d3hfTQBT/doctor-with-his-arms-crossed-white-background.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Dr. Rashedul Hasan",
+        "qualification": "MBBS, MD (Neurology)",
+        "specialty": "Neurologist",
+        "graduation": "DNB Neurology",
+        "reg_no": "BMDC-15689",
+        "experience_years": 10,
+        "available": true,
+        "display": true,
+        "workdays": [
+            "Sunday",
+            "Tuesday",
+            "Friday"
+        ],
+        "consultation_fee": 1200,
+        "img": "https://i.postimg.cc/C5R2fMND/doctors-day-handsome-brunette-cute-guy-medical-gown-with-crossed-hands.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Dr. Farzana Karim",
+        "qualification": "MBBS, DGO",
+        "specialty": "Gynecologist & Obstetrician",
+        "graduation": "Obstetrics and Gynecology",
+        "reg_no": "BMDC-19876",
+        "experience_years": 11,
+        "available": false,
+        "display": true,
+        "workdays": [
+            "Sunday",
+            "Tuesday",
+            "Thursday"
+        ],
+        "consultation_fee": 850,
+        "img": "https://i.postimg.cc/4yY0h45c/hospital-healthcare-workers-covid-19-treatment-concept-young-doctor-scrubs-making-daily-errands-clin.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Dr. Imran Chowdhury",
+        "qualification": "MBBS, FCPS (ENT)",
+        "specialty": "ENT Specialist",
+        "graduation": "Otorhinolaryngology (ENT)",
+        "reg_no": "BMDC-17654",
+        "experience_years": 8,
+        "available": true,
+        "display": true,
+        "workdays": [
+            "Sunday",
+            "Monday",
+            "Wednesday",
+            "Thursday"
+        ],
+        "consultation_fee": 700,
+        "img": "https://i.postimg.cc/tJscVR5F/portrait-friendly-male-doctor-dressed-uniform.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Dr. Nafisa Akter",
+        "qualification": "MBBS, MD (Dermatology)",
+        "specialty": "Dermatologist",
+        "graduation": "DNB Dermatology",
+        "reg_no": "BMDC-16543",
+        "experience_years": 7,
+        "available": true,
+        "display": true,
+        "workdays": [
+            "Tuesday",
+            "Thursday",
+            "Friday"
+        ],
+        "consultation_fee": 750,
+        "img": "https://i.postimg.cc/MHnLjZD7/portrait-hansome-young-male-doctor-man.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Dr. Rezaul Karim",
+        "qualification": "MBBS, MD (Neurology)",
+        "specialty": "Neurologist",
+        "graduation": "DNB Neurology",
+        "reg_no": "BMDC-13254",
+        "experience_years": 13,
+        "available": false,
+        "display": false,
+        "workdays": [
+            "Monday",
+            "Wednesday",
+            "Friday"
+        ],
+        "consultation_fee": 1100,
+        "img": "https://i.postimg.cc/XqrPyN8k/portrait-hansome-young-male-doctor-man-1.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Dr. Tamanna Islam",
+        "qualification": "MBBS, MS (Ophthalmology)",
+        "specialty": "Eye Specialist",
+        "graduation": "DNB Ophthalmology",
+        "reg_no": "BMDC-17890",
+        "experience_years": 6,
+        "available": true,
+        "display": false,
+        "workdays": [
+            "Sunday",
+            "Tuesday",
+            "Thursday"
+        ],
+        "consultation_fee": 600,
+        "img": "https://i.postimg.cc/SRHvL0T8/portrait-professional-medical-worker-posing-picture-with-arms-folded.jpg"
+    },
+    {
+        "id": 9,
+        "name": "Dr. Rafiul Alam",
+        "qualification": "MBBS, FCPS (Pediatrics)",
+        "specialty": "Child Specialist",
+        "graduation": "Pediatrics and Child Health",
+        "reg_no": "BMDC-18903",
+        "experience_years": 9,
+        "available": true,
+        "display": false,
+        "workdays": [
+            "Saturday",
+            "Monday",
+            "Wednesday"
+        ],
+        "consultation_fee": 800,
+        "img": "https://i.postimg.cc/Vv2V9yGn/woman-doctor-wearing-lab-coat-with-stethoscope-isolated.jpg"
+    },
+    {
+        "id": 10,
+        "name": "Dr. Sabrina Noor",
+        "qualification": "MBBS, MD (Psychiatry)",
+        "specialty": "Psychiatrist",
+        "graduation": "DNB Psychiatry",
+        "reg_no": "BMDC-19045",
+        "experience_years": 10,
+        "available": false,
+        "display": false,
+        "workdays": [
+            "Sunday",
+            "Tuesday",
+            "Thursday"
+        ],
+        "consultation_fee": 900,
+        "img": "https://i.postimg.cc/5yDR5c78/woman-with-stethoscope-holding-clipboard.jpg"
+    },
+    {
+        "id": 11,
+        "name": "Dr. Arif Mahmud",
+        "qualification": "MBBS, FCPS (Urology)",
+        "specialty": "Urologist",
+        "graduation": "DNB Urology",
+        "reg_no": "BMDC-12134",
+        "experience_years": 14,
+        "available": true,
+        "display": false,
+        "workdays": [
+            "Monday",
+            "Wednesday",
+            "Friday"
+        ],
+        "consultation_fee": 950,
+        "img": "https://i.postimg.cc/yx2bhqQF/young-doctor-getting-ready-work.jpg"
+    },
+    {
+        "id": 12,
+        "name": "Dr. Amina Sultana",
+        "qualification": "MBBS, FCPS (Nephrology)",
+        "specialty": "Kidney Specialist",
+        "graduation": "General Medicine",
+        "reg_no": "BMDC-17865",
+        "experience_years": 8,
+        "available": false,
+        "display": false,
+        "workdays": [
+            "Tuesday",
+            "Thursday",
+            "Friday"
+        ],
+        "consultation_fee": 950,
+        "img": "https://i.postimg.cc/yx2bhqQF/young-doctor-getting-ready-work.jpg"
+    }
+]
